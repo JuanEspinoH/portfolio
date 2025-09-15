@@ -20,7 +20,7 @@ export const idiomas = [
       techBack: ['Express js', 'Python', 'Flask', 'Sequelize', 'MySQL'],
     },
     footer: {
-      title: 'Links to my LinkedIn, GitHub, and to download my CV.',
+      title: 'Links de LinkedIn, GitHub, and para descargar mi CV.',
     },
   },
   //   EN
